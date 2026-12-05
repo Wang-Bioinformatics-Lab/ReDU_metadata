@@ -1,0 +1,3 @@
+filename	where	column	old_value	new_value	reason
+*_Holl_DOM_*		ENVOEnvironmentMaterial	sea water	river water	Site 'Holl' at 32.5545,-117.0843 is the Tijuana River at Hollister Street, 4 km inland; the same group's MSV000086926 calls this site 'Holl_RW' (river water), its beach sites SZ / OW (ReDU water coordinate check, 2026-12-05)
+*_Holl_DOM_*		SampleTypeSub1	dissolvedorganicmatter_water_saline	dissolvedorganicmatter_water_freshwater	Site 'Holl' at 32.5545,-117.0843 is the Tijuana River at Hollister Street, 4 km inland; the same group's MSV000086926 calls this site 'Holl_RW' (river water), its beach sites SZ / OW (ReDU water coordinate check, 2026-12-05)

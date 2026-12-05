@@ -1,0 +1,3 @@
+filename	where	column	old_value	new_value	reason
+lake_maggiore_pos_0125.mzml		LatitudeandLongitude	45.0002944|8.634368	45.752611|8.567778	Same sample as lake_maggiore_neg_0125 (Lake_Maggiore_0125, same sampling time), which has 45.752611,8.567778 in Lago Maggiore; 45.0003,8.6344 is in the Po plain near Valenza (ReDU water coordinate check, 2026-12-05)
+lake_monate_neg_0125.mzml		LatitudeandLongitude	45.723419|8.633882	45.792583|8.660528	Same sample as lake_monate_pos_0125 (Lake_Monate_0125, Lago di Monate), which has 45.792583,8.660528; 45.7234,8.6339 is at the south end of Lago Maggiore (ReDU water coordinate check, 2026-12-05)

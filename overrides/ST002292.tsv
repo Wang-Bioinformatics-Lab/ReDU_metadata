@@ -1,0 +1,4 @@
+filename	where	column	old_value	new_value	reason
+*_LW_*		ENVOEnvironmentMaterial	sea water	lake water	Location 'Lake Washington' (the study's own sample factor) at 47.633,-122.3, in Lake Washington, Seattle; the study gave every sample the source 'Seawater' (ReDU water coordinate check, 2026-12-05)
+*_LW_*		SampleTypeSub1	water_seawater	water_surface	Location 'Lake Washington' (the study's own sample factor) at 47.633,-122.3, in Lake Washington, Seattle; the study gave every sample the source 'Seawater' (ReDU water coordinate check, 2026-12-05)
+*_LW_*		ENVOEnvironmentBiome	missing value	freshwater lake biome	Location 'Lake Washington' (the study's own sample factor) at 47.633,-122.3, in Lake Washington, Seattle; the study gave every sample the source 'Seawater' (ReDU water coordinate check, 2026-12-05)

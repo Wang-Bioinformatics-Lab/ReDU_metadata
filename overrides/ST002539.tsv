@@ -1,0 +1,3 @@
+filename	where	column	old_value	new_value	reason
+*		LatitudeandLongitude	64.78|64.05	-64.78|-64.05	Palmer Station area, Antarctica (64.8 S, 64.1 W); the study's coordinates lack both minus signs (no Country to fix them by rule) (ReDU water coordinate check, 2026-12-05)
+*		LatitudeandLongitude	64.78|64.07	-64.78|-64.07	Palmer Station area, Antarctica (64.8 S, 64.1 W); the study's coordinates lack both minus signs (no Country to fix them by rule) (ReDU water coordinate check, 2026-12-05)

@@ -1,0 +1,2 @@
+filename	where	column	old_value	new_value	reason
+sed_13_neg.mzML		LatitudeandLongitude	0321.557|6011.162	-3.35928|-60.18603	Degrees and decimal minutes (3 deg 21.557' S, 60 deg 11.162' W, near Manaus); the same sample's sed_13_pos.mzML has -3.35928|-60.18603 (ReDU water coordinate check, 2026-12-05)

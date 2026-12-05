@@ -1,0 +1,4 @@
+filename	where	column	old_value	new_value	reason
+*		LatitudeandLongitude	-22.5|33	-22.5|-33	DeepDOM cruise (R/V Knorr KN210-04, 2013), Montevideo to Barbados in the western Atlantic: the longitudes lack their minus sign (as given they lie in Mozambique, the Congo basin and the Arabian Sea) (ReDU water coordinate check, 2026-12-05)
+*		LatitudeandLongitude	-3|28.5	-3|-28.5	DeepDOM cruise (R/V Knorr KN210-04, 2013), Montevideo to Barbados in the western Atlantic: the longitudes lack their minus sign (as given they lie in Mozambique, the Congo basin and the Arabian Sea) (ReDU water coordinate check, 2026-12-05)
+*		LatitudeandLongitude	10|55	10|-55	DeepDOM cruise (R/V Knorr KN210-04, 2013), Montevideo to Barbados in the western Atlantic: the longitudes lack their minus sign (as given they lie in Mozambique, the Congo basin and the Arabian Sea) (ReDU water coordinate check, 2026-12-05)

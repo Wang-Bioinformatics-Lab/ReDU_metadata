@@ -1,0 +1,2 @@
+filename	where	column	old_value	new_value	reason
+*		LatitudeandLongitude		missing value	Inter-laboratory trial (calibrants, blanks and spiked samples, 'NORMAN Semiquantitative trial'): the positions are those of the participating labs (University of Athens, University of Bath), not of sampling sites (ReDU water coordinate check, 2026-12-05)
