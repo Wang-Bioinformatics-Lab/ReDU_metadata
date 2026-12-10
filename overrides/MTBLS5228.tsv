@@ -1,0 +1,2 @@
+filename	where	column	old_value	new_value	reason
+*	SampleType=environmental	LatitudeandLongitude	missing value	31.6667|-64.1667	Study protocol: seawater from the Bermuda Atlantic Time-series Study (BATS) site (protocol: 31 40'N 64 10'W), all cruises 2016-2019 (GeoMASST gap check, 2026-12-10)
