@@ -1,0 +1,2 @@
+filename	where	column	old_value	new_value	reason
+*		NCBITaxonomy	10090|Mus musculus	10116|Rattus norvegicus	Study protocol: "SD rats, female", 3 groups of 8 (the 24 samples); paper PMID 39951448 (PLoS One, 10.1371/journal.pone.0317832) uses ovariectomized Sprague-Dawley rats; the MetaboLights organism field and sample sheet wrongly say Mus musculus (organism check, 2026-12-21)
