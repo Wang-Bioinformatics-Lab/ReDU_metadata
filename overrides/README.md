@@ -26,8 +26,12 @@ Rules:
   `latitude|longitude` in decimal degrees.
 - An ontology term (ENVO, UBERON, DOID, HPO) also sets its Index column; `NCBITaxonomy` also sets
   `NCBIRank` and `NCBIDivision` (the lineage follows in the workflow).
+- `Exposure` takes an ECTO / PECO term and also sets `ExposureIndex` and `OrganismExposureAgent` /
+  `OrganismExposureAgentIndex`; `FoodOntologyTerm` takes a GFOP term and also sets `FoodOntologyIndex`.
+- `SubjectIdentifierAsRecorded` also sets `UniqueSubjectID` (`<dataset>_<subject>`); `AgeInYears` also sets
+  `LifeStage` on human rows. `AgeInYears`, `BodyMassIndex` and `TimePointHoursRelativeToEvent` take numbers.
 - Not allowed: the columns that identify the file (`filename`, `USI`, the dataset, `DataSource`) and the columns
-  set from others (Index columns, NCBI lineage). `Exposure`, `CellLine` and `FoodOntologyTerm` are not
+  set from others (Index columns, NCBI lineage, `UniqueSubjectID`, the exposure agent). `CellLine` is not
   supported yet.
 - Lines apply in order; a later line wins for the same file and column.
 
